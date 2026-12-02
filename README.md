@@ -10,10 +10,6 @@
 
 <br />
 
-I build programming languages, browser engines and tools for creating games.
-My projects explore how software works beneath the surface: from parsing source code
-and generating assembly to laying out a web page and rendering a scene.
-
 ### Selected projects
 
 | Project | What I'm building | Core technology |
