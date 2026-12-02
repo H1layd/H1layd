@@ -24,7 +24,7 @@ and generating assembly to laying out a web page and rendering a scene.
 
 ### Areas of interest
 
-Language design &nbsp; · &nbsp; Compilers &nbsp; · &nbsp; Browser internals &nbsp; · &nbsp; Real-time graphics
+
 
 ---
 
